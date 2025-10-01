@@ -1,9 +1,9 @@
 appId: com.careem.acma.qa
 ---
-- runFlow: flows/login_flow.yaml
-- runFlow: flows/payment_setup_flow.yaml
-- runFlow: flows/recipient_setup_flow.yaml
-- runFlow: flows/payment_completion_flow.yaml
+- runFlow: flows/authentication/login_flow.yaml
+- runFlow: flows/payment/payment_setup_flow.yaml
+- runFlow: flows/recipient/recipient_setup_flow.yaml
+- runFlow: flows/payment/payment_completion_flow.yaml
 
 
 
