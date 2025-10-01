@@ -1,0 +1,31 @@
+appId: com.careem.acma.qa
+---
+- extendedWaitUntil:
+    visible: Payment method 
+    optional: true
+    timeout: 60000
+
+- tapOn:
+    text: Edit
+    index: 2
+- longPressOn:
+    point: 83%,14%
+
+- tapOn: arrowLeft
+- tapOn:
+    text: Edit
+    index: 2
+- longPressOn:
+    point: 83%,14%
+- tapOn: Confirm
+- tapOn: chevronDown
+- tapOn: Edit
+- longPressOn:
+    point: 83%,14%
+- tapOn: arrowLeft
+- tapOn: Edit
+- longPressOn:
+    point: 83%,14%
+- tapOn: Confirm
+- back
+- tapOn: Confirm and pay

@@ -1,0 +1,31 @@
+appId: com.careem.acma.qa
+---
+- tapOn: Someone else
+- tapOn: Bank account
+
+- longPressOn:
+    point: 4%,23%
+- tapOn: Find bank
+- inputText: 'Asia United Bank'
+- tapOn:
+    text: Asia United Bank
+    index: 1
+
+- doubleTapOn:
+    point: 4%,33%
+- inputText: '5432789312313465'
+- tapOn: Confirm and continue
+- tapOn: Enter full name
+- inputText: 'zain'
+- tapOn: Enter Address
+- inputText: '123 Philippines'
+- tapOn: zain
+- inputText: ' ali'
+- tapOn:
+    point: 4%,70%
+- tapOn: Find relationship
+- inputText: 'Brother'
+- tapOn:
+    text: Brother
+    index: 1
+- tapOn: Confirm and continue

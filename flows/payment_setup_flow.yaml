@@ -1,0 +1,19 @@
+appId: com.careem.acma.qa
+---
+- tapOn: 
+    id: CPayButton
+
+- extendedWaitUntil:
+    visible: Continue 
+    optional: true
+    timeout: 50000
+
+- longPressOn:
+    point: 4%,29%
+
+- tapOn: Search by country or currency
+- inputText: 'Philippines'
+- tapOn:
+    point: 0%,20%
+- tapOn: Continue
+- tapOn: Add

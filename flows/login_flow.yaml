@@ -1,0 +1,28 @@
+appId: com.careem.acma.qa
+---
+- launchApp:
+    clearState: true
+
+- extendedWaitUntil:
+    visible: Continue With Phone Number 
+    optional: true
+    timeout: 60000
+
+- tapOn: Continue with phone number
+- tapOn:
+    id: country_model
+
+- inputText: 'United Arab Emirates'
+- tapOn:
+    text: United Arab Emirates
+    index: 1
+- tapOn:
+    id: phone_number_edittext
+- inputText: '520800505'
+- tapOn:
+    text: 'Continue'
+- tapOn:
+    id: edit_otp_code
+- inputText: '1234'
+
+- tapOn: I'll do this later
